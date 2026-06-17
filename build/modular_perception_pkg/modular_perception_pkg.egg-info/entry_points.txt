@@ -1,0 +1,5 @@
+[console_scripts]
+cosmos_debug = perception.cosmos_debug:main
+perception_node = perception.perception_main:main
+perception_offline = perception.perception_offline:main
+

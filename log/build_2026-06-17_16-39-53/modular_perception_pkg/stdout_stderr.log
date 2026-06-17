@@ -1,0 +1,80 @@
+running egg_info
+creating ../build/modular_perception_pkg/modular_perception_pkg.egg-info
+writing ../build/modular_perception_pkg/modular_perception_pkg.egg-info/PKG-INFO
+writing dependency_links to ../build/modular_perception_pkg/modular_perception_pkg.egg-info/dependency_links.txt
+writing entry points to ../build/modular_perception_pkg/modular_perception_pkg.egg-info/entry_points.txt
+writing requirements to ../build/modular_perception_pkg/modular_perception_pkg.egg-info/requires.txt
+writing top-level names to ../build/modular_perception_pkg/modular_perception_pkg.egg-info/top_level.txt
+writing manifest file '../build/modular_perception_pkg/modular_perception_pkg.egg-info/SOURCES.txt'
+reading manifest file '../build/modular_perception_pkg/modular_perception_pkg.egg-info/SOURCES.txt'
+writing manifest file '../build/modular_perception_pkg/modular_perception_pkg.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /workspace/build/modular_perception_pkg/build
+creating /workspace/build/modular_perception_pkg/build/lib
+creating /workspace/build/modular_perception_pkg/build/lib/perception
+copying perception/perception_pipeline.py -> /workspace/build/modular_perception_pkg/build/lib/perception
+copying perception/transform.py -> /workspace/build/modular_perception_pkg/build/lib/perception
+copying perception/perception_main.py -> /workspace/build/modular_perception_pkg/build/lib/perception
+copying perception/perception_offline.py -> /workspace/build/modular_perception_pkg/build/lib/perception
+copying perception/slam_tracker.py -> /workspace/build/modular_perception_pkg/build/lib/perception
+copying perception/sementic_map.py -> /workspace/build/modular_perception_pkg/build/lib/perception
+copying perception/cosmos_debug.py -> /workspace/build/modular_perception_pkg/build/lib/perception
+copying perception/cosmos_client.py -> /workspace/build/modular_perception_pkg/build/lib/perception
+copying perception/depth_utils.py -> /workspace/build/modular_perception_pkg/build/lib/perception
+copying perception/env_percep.py -> /workspace/build/modular_perception_pkg/build/lib/perception
+copying perception/instruction_parse.py -> /workspace/build/modular_perception_pkg/build/lib/perception
+copying perception/scene_graph.py -> /workspace/build/modular_perception_pkg/build/lib/perception
+copying perception/__init__.py -> /workspace/build/modular_perception_pkg/build/lib/perception
+copying perception/node.py -> /workspace/build/modular_perception_pkg/build/lib/perception
+running install
+running install_lib
+creating /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception
+copying /workspace/build/modular_perception_pkg/build/lib/perception/perception_pipeline.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception
+copying /workspace/build/modular_perception_pkg/build/lib/perception/transform.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception
+copying /workspace/build/modular_perception_pkg/build/lib/perception/perception_main.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception
+copying /workspace/build/modular_perception_pkg/build/lib/perception/perception_offline.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception
+copying /workspace/build/modular_perception_pkg/build/lib/perception/slam_tracker.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception
+copying /workspace/build/modular_perception_pkg/build/lib/perception/sementic_map.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception
+copying /workspace/build/modular_perception_pkg/build/lib/perception/cosmos_debug.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception
+copying /workspace/build/modular_perception_pkg/build/lib/perception/cosmos_client.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception
+copying /workspace/build/modular_perception_pkg/build/lib/perception/depth_utils.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception
+copying /workspace/build/modular_perception_pkg/build/lib/perception/env_percep.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception
+copying /workspace/build/modular_perception_pkg/build/lib/perception/instruction_parse.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception
+copying /workspace/build/modular_perception_pkg/build/lib/perception/scene_graph.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception
+copying /workspace/build/modular_perception_pkg/build/lib/perception/__init__.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception
+copying /workspace/build/modular_perception_pkg/build/lib/perception/node.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception
+byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/perception_pipeline.py to perception_pipeline.cpython-310.pyc
+byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/transform.py to transform.cpython-310.pyc
+byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/perception_main.py to perception_main.cpython-310.pyc
+byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/perception_offline.py to perception_offline.cpython-310.pyc
+byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/slam_tracker.py to slam_tracker.cpython-310.pyc
+byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/sementic_map.py to sementic_map.cpython-310.pyc
+byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/cosmos_debug.py to cosmos_debug.cpython-310.pyc
+byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/cosmos_client.py to cosmos_client.cpython-310.pyc
+byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/depth_utils.py to depth_utils.cpython-310.pyc
+byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/env_percep.py to env_percep.cpython-310.pyc
+byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/instruction_parse.py to instruction_parse.cpython-310.pyc
+byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/scene_graph.py to scene_graph.cpython-310.pyc
+byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/__init__.py to __init__.cpython-310.pyc
+byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/node.py to node.cpython-310.pyc
+running install_data
+creating /workspace/install/modular_perception_pkg/share/ament_index
+creating /workspace/install/modular_perception_pkg/share/ament_index/resource_index
+creating /workspace/install/modular_perception_pkg/share/ament_index/resource_index/packages
+copying resource/modular_perception_pkg -> /workspace/install/modular_perception_pkg/share/ament_index/resource_index/packages
+copying package.xml -> /workspace/install/modular_perception_pkg/share/modular_perception_pkg
+creating /workspace/install/modular_perception_pkg/share/modular_perception_pkg/config
+copying perception/perception_settings.yaml -> /workspace/install/modular_perception_pkg/share/modular_perception_pkg/config
+copying perception/config.yaml -> /workspace/install/modular_perception_pkg/share/modular_perception_pkg/config
+creating /workspace/install/modular_perception_pkg/share/modular_perception_pkg/fixtures
+copying perception/fixtures/instruction_navigate.json -> /workspace/install/modular_perception_pkg/share/modular_perception_pkg/fixtures
+copying perception/fixtures/cosmos_go_straight.json -> /workspace/install/modular_perception_pkg/share/modular_perception_pkg/fixtures
+copying perception/fixtures/cosmos_breakdown_subtasks.json -> /workspace/install/modular_perception_pkg/share/modular_perception_pkg/fixtures
+running install_egg_info
+Copying ../build/modular_perception_pkg/modular_perception_pkg.egg-info to /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/modular_perception_pkg-0.0.1-py3.10.egg-info
+running install_scripts
+Installing cosmos_debug script to /workspace/install/modular_perception_pkg/bin
+Installing perception_node script to /workspace/install/modular_perception_pkg/bin
+Installing perception_offline script to /workspace/install/modular_perception_pkg/bin
+writing list of installed files to '/workspace/build/modular_perception_pkg/install.log'

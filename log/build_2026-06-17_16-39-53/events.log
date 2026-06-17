@@ -1,0 +1,90 @@
+[0.000000] (-) TimerEvent: {}
+[0.000092] (modular_perception_pkg) JobQueued: {'identifier': 'modular_perception_pkg', 'dependencies': OrderedDict()}
+[0.000130] (modular_perception_pkg) JobStarted: {'identifier': 'modular_perception_pkg'}
+[0.099673] (-) TimerEvent: {}
+[0.199965] (-) TimerEvent: {}
+[0.221216] (modular_perception_pkg) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../build/modular_perception_pkg', 'build', '--build-base', '/workspace/build/modular_perception_pkg/build', 'install', '--record', '/workspace/build/modular_perception_pkg/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/workspace/src', 'env': {'HOSTNAME': '815f0c4b7ed3', 'SHLVL': '1', 'HOME': '/root', 'OLDPWD': '/', 'ROS_DISTRO': 'humble', '_': '/usr/bin/colcon', 'TERM': 'xterm', 'PATH': '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'PWD': '/workspace/build/modular_perception_pkg', 'LC_ALL': 'C.UTF-8', 'COLCON': '1', 'PYTHONPATH': '/workspace/build/modular_perception_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/install/modular_perception_pkg/lib/python3.10/site-packages:'}, 'shell': False}
+[0.300176] (-) TimerEvent: {}
+[0.305573] (modular_perception_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[0.305846] (modular_perception_pkg) StdoutLine: {'line': b'creating ../build/modular_perception_pkg/modular_perception_pkg.egg-info\n'}
+[0.306004] (modular_perception_pkg) StdoutLine: {'line': b'writing ../build/modular_perception_pkg/modular_perception_pkg.egg-info/PKG-INFO\n'}
+[0.306071] (modular_perception_pkg) StdoutLine: {'line': b'writing dependency_links to ../build/modular_perception_pkg/modular_perception_pkg.egg-info/dependency_links.txt\n'}
+[0.306121] (modular_perception_pkg) StdoutLine: {'line': b'writing entry points to ../build/modular_perception_pkg/modular_perception_pkg.egg-info/entry_points.txt\n'}
+[0.306171] (modular_perception_pkg) StdoutLine: {'line': b'writing requirements to ../build/modular_perception_pkg/modular_perception_pkg.egg-info/requires.txt\n'}
+[0.306220] (modular_perception_pkg) StdoutLine: {'line': b'writing top-level names to ../build/modular_perception_pkg/modular_perception_pkg.egg-info/top_level.txt\n'}
+[0.306383] (modular_perception_pkg) StdoutLine: {'line': b"writing manifest file '../build/modular_perception_pkg/modular_perception_pkg.egg-info/SOURCES.txt'\n"}
+[0.306609] (modular_perception_pkg) StdoutLine: {'line': b"reading manifest file '../build/modular_perception_pkg/modular_perception_pkg.egg-info/SOURCES.txt'\n"}
+[0.306994] (modular_perception_pkg) StdoutLine: {'line': b"writing manifest file '../build/modular_perception_pkg/modular_perception_pkg.egg-info/SOURCES.txt'\n"}
+[0.307066] (modular_perception_pkg) StdoutLine: {'line': b'running build\n'}
+[0.307119] (modular_perception_pkg) StdoutLine: {'line': b'running build_py\n'}
+[0.307194] (modular_perception_pkg) StdoutLine: {'line': b'creating /workspace/build/modular_perception_pkg/build\n'}
+[0.307246] (modular_perception_pkg) StdoutLine: {'line': b'creating /workspace/build/modular_perception_pkg/build/lib\n'}
+[0.307295] (modular_perception_pkg) StdoutLine: {'line': b'creating /workspace/build/modular_perception_pkg/build/lib/perception\n'}
+[0.307344] (modular_perception_pkg) StdoutLine: {'line': b'copying perception/perception_pipeline.py -> /workspace/build/modular_perception_pkg/build/lib/perception\n'}
+[0.307477] (modular_perception_pkg) StdoutLine: {'line': b'copying perception/transform.py -> /workspace/build/modular_perception_pkg/build/lib/perception\n'}
+[0.307561] (modular_perception_pkg) StdoutLine: {'line': b'copying perception/perception_main.py -> /workspace/build/modular_perception_pkg/build/lib/perception\n'}
+[0.307615] (modular_perception_pkg) StdoutLine: {'line': b'copying perception/perception_offline.py -> /workspace/build/modular_perception_pkg/build/lib/perception\n'}
+[0.307665] (modular_perception_pkg) StdoutLine: {'line': b'copying perception/slam_tracker.py -> /workspace/build/modular_perception_pkg/build/lib/perception\n'}
+[0.307714] (modular_perception_pkg) StdoutLine: {'line': b'copying perception/sementic_map.py -> /workspace/build/modular_perception_pkg/build/lib/perception\n'}
+[0.307762] (modular_perception_pkg) StdoutLine: {'line': b'copying perception/cosmos_debug.py -> /workspace/build/modular_perception_pkg/build/lib/perception\n'}
+[0.307810] (modular_perception_pkg) StdoutLine: {'line': b'copying perception/cosmos_client.py -> /workspace/build/modular_perception_pkg/build/lib/perception\n'}
+[0.307883] (modular_perception_pkg) StdoutLine: {'line': b'copying perception/depth_utils.py -> /workspace/build/modular_perception_pkg/build/lib/perception\n'}
+[0.307930] (modular_perception_pkg) StdoutLine: {'line': b'copying perception/env_percep.py -> /workspace/build/modular_perception_pkg/build/lib/perception\n'}
+[0.307974] (modular_perception_pkg) StdoutLine: {'line': b'copying perception/instruction_parse.py -> /workspace/build/modular_perception_pkg/build/lib/perception\n'}
+[0.308018] (modular_perception_pkg) StdoutLine: {'line': b'copying perception/scene_graph.py -> /workspace/build/modular_perception_pkg/build/lib/perception\n'}
+[0.308062] (modular_perception_pkg) StdoutLine: {'line': b'copying perception/__init__.py -> /workspace/build/modular_perception_pkg/build/lib/perception\n'}
+[0.308106] (modular_perception_pkg) StdoutLine: {'line': b'copying perception/node.py -> /workspace/build/modular_perception_pkg/build/lib/perception\n'}
+[0.308149] (modular_perception_pkg) StdoutLine: {'line': b'running install\n'}
+[0.308194] (modular_perception_pkg) StdoutLine: {'line': b'running install_lib\n'}
+[0.308261] (modular_perception_pkg) StdoutLine: {'line': b'creating /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception\n'}
+[0.308316] (modular_perception_pkg) StdoutLine: {'line': b'copying /workspace/build/modular_perception_pkg/build/lib/perception/perception_pipeline.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception\n'}
+[0.308377] (modular_perception_pkg) StdoutLine: {'line': b'copying /workspace/build/modular_perception_pkg/build/lib/perception/transform.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception\n'}
+[0.308459] (modular_perception_pkg) StdoutLine: {'line': b'copying /workspace/build/modular_perception_pkg/build/lib/perception/perception_main.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception\n'}
+[0.308512] (modular_perception_pkg) StdoutLine: {'line': b'copying /workspace/build/modular_perception_pkg/build/lib/perception/perception_offline.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception\n'}
+[0.308576] (modular_perception_pkg) StdoutLine: {'line': b'copying /workspace/build/modular_perception_pkg/build/lib/perception/slam_tracker.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception\n'}
+[0.308625] (modular_perception_pkg) StdoutLine: {'line': b'copying /workspace/build/modular_perception_pkg/build/lib/perception/sementic_map.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception\n'}
+[0.308673] (modular_perception_pkg) StdoutLine: {'line': b'copying /workspace/build/modular_perception_pkg/build/lib/perception/cosmos_debug.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception\n'}
+[0.308720] (modular_perception_pkg) StdoutLine: {'line': b'copying /workspace/build/modular_perception_pkg/build/lib/perception/cosmos_client.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception\n'}
+[0.308768] (modular_perception_pkg) StdoutLine: {'line': b'copying /workspace/build/modular_perception_pkg/build/lib/perception/depth_utils.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception\n'}
+[0.308838] (modular_perception_pkg) StdoutLine: {'line': b'copying /workspace/build/modular_perception_pkg/build/lib/perception/env_percep.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception\n'}
+[0.308896] (modular_perception_pkg) StdoutLine: {'line': b'copying /workspace/build/modular_perception_pkg/build/lib/perception/instruction_parse.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception\n'}
+[0.308941] (modular_perception_pkg) StdoutLine: {'line': b'copying /workspace/build/modular_perception_pkg/build/lib/perception/scene_graph.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception\n'}
+[0.308985] (modular_perception_pkg) StdoutLine: {'line': b'copying /workspace/build/modular_perception_pkg/build/lib/perception/__init__.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception\n'}
+[0.309029] (modular_perception_pkg) StdoutLine: {'line': b'copying /workspace/build/modular_perception_pkg/build/lib/perception/node.py -> /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception\n'}
+[0.309074] (modular_perception_pkg) StdoutLine: {'line': b'byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/perception_pipeline.py to perception_pipeline.cpython-310.pyc\n'}
+[0.309546] (modular_perception_pkg) StdoutLine: {'line': b'byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/transform.py to transform.cpython-310.pyc\n'}
+[0.309704] (modular_perception_pkg) StdoutLine: {'line': b'byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/perception_main.py to perception_main.cpython-310.pyc\n'}
+[0.310064] (modular_perception_pkg) StdoutLine: {'line': b'byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/perception_offline.py to perception_offline.cpython-310.pyc\n'}
+[0.310175] (modular_perception_pkg) StdoutLine: {'line': b'byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/slam_tracker.py to slam_tracker.cpython-310.pyc\n'}
+[0.310322] (modular_perception_pkg) StdoutLine: {'line': b'byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/sementic_map.py to sementic_map.cpython-310.pyc\n'}
+[0.310479] (modular_perception_pkg) StdoutLine: {'line': b'byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/cosmos_debug.py to cosmos_debug.cpython-310.pyc\n'}
+[0.310631] (modular_perception_pkg) StdoutLine: {'line': b'byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/cosmos_client.py to cosmos_client.cpython-310.pyc\n'}
+[0.311211] (modular_perception_pkg) StdoutLine: {'line': b'byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/depth_utils.py to depth_utils.cpython-310.pyc\n'}
+[0.311343] (modular_perception_pkg) StdoutLine: {'line': b'byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/env_percep.py to env_percep.cpython-310.pyc\n'}
+[0.311507] (modular_perception_pkg) StdoutLine: {'line': b'byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/instruction_parse.py to instruction_parse.cpython-310.pyc\n'}
+[0.311920] (modular_perception_pkg) StdoutLine: {'line': b'byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/scene_graph.py to scene_graph.cpython-310.pyc\n'}
+[0.312110] (modular_perception_pkg) StdoutLine: {'line': b'byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/__init__.py to __init__.cpython-310.pyc\n'}
+[0.312168] (modular_perception_pkg) StdoutLine: {'line': b'byte-compiling /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/perception/node.py to node.cpython-310.pyc\n'}
+[0.312232] (modular_perception_pkg) StdoutLine: {'line': b'running install_data\n'}
+[0.312302] (modular_perception_pkg) StdoutLine: {'line': b'creating /workspace/install/modular_perception_pkg/share/ament_index\n'}
+[0.312350] (modular_perception_pkg) StdoutLine: {'line': b'creating /workspace/install/modular_perception_pkg/share/ament_index/resource_index\n'}
+[0.312398] (modular_perception_pkg) StdoutLine: {'line': b'creating /workspace/install/modular_perception_pkg/share/ament_index/resource_index/packages\n'}
+[0.312458] (modular_perception_pkg) StdoutLine: {'line': b'copying resource/modular_perception_pkg -> /workspace/install/modular_perception_pkg/share/ament_index/resource_index/packages\n'}
+[0.312533] (modular_perception_pkg) StdoutLine: {'line': b'copying package.xml -> /workspace/install/modular_perception_pkg/share/modular_perception_pkg\n'}
+[0.312587] (modular_perception_pkg) StdoutLine: {'line': b'creating /workspace/install/modular_perception_pkg/share/modular_perception_pkg/config\n'}
+[0.312635] (modular_perception_pkg) StdoutLine: {'line': b'copying perception/perception_settings.yaml -> /workspace/install/modular_perception_pkg/share/modular_perception_pkg/config\n'}
+[0.312682] (modular_perception_pkg) StdoutLine: {'line': b'copying perception/config.yaml -> /workspace/install/modular_perception_pkg/share/modular_perception_pkg/config\n'}
+[0.312729] (modular_perception_pkg) StdoutLine: {'line': b'creating /workspace/install/modular_perception_pkg/share/modular_perception_pkg/fixtures\n'}
+[0.312776] (modular_perception_pkg) StdoutLine: {'line': b'copying perception/fixtures/instruction_navigate.json -> /workspace/install/modular_perception_pkg/share/modular_perception_pkg/fixtures\n'}
+[0.312823] (modular_perception_pkg) StdoutLine: {'line': b'copying perception/fixtures/cosmos_go_straight.json -> /workspace/install/modular_perception_pkg/share/modular_perception_pkg/fixtures\n'}
+[0.312886] (modular_perception_pkg) StdoutLine: {'line': b'copying perception/fixtures/cosmos_breakdown_subtasks.json -> /workspace/install/modular_perception_pkg/share/modular_perception_pkg/fixtures\n'}
+[0.312931] (modular_perception_pkg) StdoutLine: {'line': b'running install_egg_info\n'}
+[0.313613] (modular_perception_pkg) StdoutLine: {'line': b'Copying ../build/modular_perception_pkg/modular_perception_pkg.egg-info to /workspace/install/modular_perception_pkg/lib/python3.10/site-packages/modular_perception_pkg-0.0.1-py3.10.egg-info\n'}
+[0.313937] (modular_perception_pkg) StdoutLine: {'line': b'running install_scripts\n'}
+[0.322892] (modular_perception_pkg) StdoutLine: {'line': b'Installing cosmos_debug script to /workspace/install/modular_perception_pkg/bin\n'}
+[0.322962] (modular_perception_pkg) StdoutLine: {'line': b'Installing perception_node script to /workspace/install/modular_perception_pkg/bin\n'}
+[0.323007] (modular_perception_pkg) StdoutLine: {'line': b'Installing perception_offline script to /workspace/install/modular_perception_pkg/bin\n'}
+[0.323147] (modular_perception_pkg) StdoutLine: {'line': b"writing list of installed files to '/workspace/build/modular_perception_pkg/install.log'\n"}
+[0.332125] (modular_perception_pkg) CommandEnded: {'returncode': 0}
+[0.344635] (modular_perception_pkg) JobEnded: {'identifier': 'modular_perception_pkg', 'rc': 0}
+[0.344968] (-) EventReactorShutdown: {}

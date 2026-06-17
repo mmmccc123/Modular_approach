@@ -1,0 +1,13 @@
+{
+  "content": "<think>\nUser wants to navigate to the red brick after passing the blue brick.\n</think>\n{\"action\": \"navigate\", \"target\": {\"class\": \"red brick\"}, \"constraints\": [\"avoid people\"], \"multi_step\": [{\"action\": \"go_forward\", \"target\": {\"landmark\": \"blue brick\"}}, {\"action\": \"turn_left\", \"target\": {}}, {\"action\": \"go_forward\", \"target\": {\"class\": \"red brick\"}}]}",
+  "parsed_instruction": {
+    "action": "navigate",
+    "target": {"class": "red brick"},
+    "constraints": ["avoid people"],
+    "multi_step": [
+      {"action": "go_forward", "target": {"landmark": "blue brick"}},
+      {"action": "turn_left", "target": {}},
+      {"action": "go_forward", "target": {"class": "red brick"}}
+    ]
+  }
+}
