@@ -8,7 +8,7 @@ from enum import Enum
 from pathlib import Path
 from typing import Any, Optional
 
-import requests
+
 import yaml
 
 FIXTURES_DIR = Path(__file__).parent / "fixtures"

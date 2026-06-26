@@ -1,0 +1,19 @@
+[0.509s] Invoking command in '/workspace/modular_approach/build/modular_perception_pkg': PYTHONPATH=/workspace/modular_approach/build/modular_perception_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/modular_approach/install/modular_perception_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /workspace/modular_approach/build/modular_perception_pkg/build --no-deps symlink_data
+[0.701s] running develop
+[0.808s] running egg_info
+[0.809s] writing modular_perception_pkg.egg-info/PKG-INFO
+[0.809s] writing dependency_links to modular_perception_pkg.egg-info/dependency_links.txt
+[0.809s] writing entry points to modular_perception_pkg.egg-info/entry_points.txt
+[0.809s] writing requirements to modular_perception_pkg.egg-info/requires.txt
+[0.809s] writing top-level names to modular_perception_pkg.egg-info/top_level.txt
+[0.810s] reading manifest file 'modular_perception_pkg.egg-info/SOURCES.txt'
+[0.811s] writing manifest file 'modular_perception_pkg.egg-info/SOURCES.txt'
+[0.812s] running build_ext
+[0.812s] Creating /workspace/modular_approach/install/modular_perception_pkg/lib/python3.10/site-packages/modular-perception-pkg.egg-link (link to .)
+[0.812s] Installing cosmos_debug script to /workspace/modular_approach/install/modular_perception_pkg/lib/modular_perception_pkg
+[0.812s] Installing perception_node script to /workspace/modular_approach/install/modular_perception_pkg/lib/modular_perception_pkg
+[0.812s] Installing perception_offline script to /workspace/modular_approach/install/modular_perception_pkg/lib/modular_perception_pkg
+[0.813s] 
+[0.813s] Installed /workspace/modular_approach/build/modular_perception_pkg
+[0.813s] running symlink_data
+[0.847s] Invoked command in '/workspace/modular_approach/build/modular_perception_pkg' returned '0': PYTHONPATH=/workspace/modular_approach/build/modular_perception_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/modular_approach/install/modular_perception_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /workspace/modular_approach/build/modular_perception_pkg/build --no-deps symlink_data

@@ -1,0 +1,33 @@
+[0.388s] Invoking command in '/workspace/modular_approach/build/modular_perception_pkg': PYTHONPATH=/workspace/modular_approach/build/modular_perception_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/modular_approach/install/modular_perception_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /workspace/modular_approach/build/modular_perception_pkg/build --no-deps symlink_data
+[0.536s] running develop
+[0.642s] running egg_info
+[0.642s] creating modular_perception_pkg.egg-info
+[0.642s] writing modular_perception_pkg.egg-info/PKG-INFO
+[0.642s] writing dependency_links to modular_perception_pkg.egg-info/dependency_links.txt
+[0.642s] writing entry points to modular_perception_pkg.egg-info/entry_points.txt
+[0.643s] writing requirements to modular_perception_pkg.egg-info/requires.txt
+[0.643s] writing top-level names to modular_perception_pkg.egg-info/top_level.txt
+[0.643s] writing manifest file 'modular_perception_pkg.egg-info/SOURCES.txt'
+[0.643s] reading manifest file 'modular_perception_pkg.egg-info/SOURCES.txt'
+[0.644s] writing manifest file 'modular_perception_pkg.egg-info/SOURCES.txt'
+[0.644s] running build_ext
+[0.644s] Creating /workspace/modular_approach/install/modular_perception_pkg/lib/python3.10/site-packages/modular-perception-pkg.egg-link (link to .)
+[0.645s] Installing cosmos_debug script to /workspace/modular_approach/install/modular_perception_pkg/lib/modular_perception_pkg
+[0.645s] Installing perception_node script to /workspace/modular_approach/install/modular_perception_pkg/lib/modular_perception_pkg
+[0.645s] Installing perception_offline script to /workspace/modular_approach/install/modular_perception_pkg/lib/modular_perception_pkg
+[0.645s] 
+[0.645s] Installed /workspace/modular_approach/build/modular_perception_pkg
+[0.645s] running symlink_data
+[0.645s] creating /workspace/modular_approach/install/modular_perception_pkg/share/ament_index
+[0.645s] creating /workspace/modular_approach/install/modular_perception_pkg/share/ament_index/resource_index
+[0.645s] creating /workspace/modular_approach/install/modular_perception_pkg/share/ament_index/resource_index/packages
+[0.645s] symbolically linking /workspace/modular_approach/build/modular_perception_pkg/resource/modular_perception_pkg -> /workspace/modular_approach/install/modular_perception_pkg/share/ament_index/resource_index/packages
+[0.645s] symbolically linking /workspace/modular_approach/build/modular_perception_pkg/package.xml -> /workspace/modular_approach/install/modular_perception_pkg/share/modular_perception_pkg
+[0.645s] creating /workspace/modular_approach/install/modular_perception_pkg/share/modular_perception_pkg/config
+[0.645s] symbolically linking /workspace/modular_approach/build/modular_perception_pkg/perception/perception_settings.yaml -> /workspace/modular_approach/install/modular_perception_pkg/share/modular_perception_pkg/config
+[0.645s] symbolically linking /workspace/modular_approach/build/modular_perception_pkg/perception/config.yaml -> /workspace/modular_approach/install/modular_perception_pkg/share/modular_perception_pkg/config
+[0.646s] creating /workspace/modular_approach/install/modular_perception_pkg/share/modular_perception_pkg/fixtures
+[0.646s] symbolically linking /workspace/modular_approach/build/modular_perception_pkg/perception/fixtures/instruction_navigate.json -> /workspace/modular_approach/install/modular_perception_pkg/share/modular_perception_pkg/fixtures
+[0.646s] symbolically linking /workspace/modular_approach/build/modular_perception_pkg/perception/fixtures/cosmos_go_straight.json -> /workspace/modular_approach/install/modular_perception_pkg/share/modular_perception_pkg/fixtures
+[0.646s] symbolically linking /workspace/modular_approach/build/modular_perception_pkg/perception/fixtures/cosmos_breakdown_subtasks.json -> /workspace/modular_approach/install/modular_perception_pkg/share/modular_perception_pkg/fixtures
+[0.657s] Invoked command in '/workspace/modular_approach/build/modular_perception_pkg' returned '0': PYTHONPATH=/workspace/modular_approach/build/modular_perception_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/modular_approach/install/modular_perception_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /workspace/modular_approach/build/modular_perception_pkg/build --no-deps symlink_data

@@ -16,7 +16,7 @@ def main():
     )
     args = parser.parse_args()
 
-    bundle = run_offline_tick(instruction=args.instruction)
+    bundle = run_offline_tick()
     print(bundle_to_json(bundle))
 
 

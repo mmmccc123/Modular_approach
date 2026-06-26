@@ -1,5 +1,7 @@
-numpy
+numpy<2.0.0,>=1.23.0
+opencv-python
 pyyaml
 requests
 setuptools
+torch
 ultralytics

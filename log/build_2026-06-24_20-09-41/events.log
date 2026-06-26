@@ -1,0 +1,32 @@
+[0.000000] (-) TimerEvent: {}
+[0.000244] (modular_perception_pkg) JobQueued: {'identifier': 'modular_perception_pkg', 'dependencies': OrderedDict()}
+[0.000396] (modular_perception_pkg) JobStarted: {'identifier': 'modular_perception_pkg'}
+[0.098566] (-) TimerEvent: {}
+[0.199347] (-) TimerEvent: {}
+[0.299526] (-) TimerEvent: {}
+[0.399721] (-) TimerEvent: {}
+[0.499915] (-) TimerEvent: {}
+[0.536284] (modular_perception_pkg) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/workspace/modular_approach/build/modular_perception_pkg/build', '--no-deps', 'symlink_data'], 'cwd': '/workspace/modular_approach/build/modular_perception_pkg', 'env': {'HOSTNAME': 'wolfwagen-ub01.csc.ncsu.edu', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/root', 'OLDPWD': '/', 'ROS_PYTHON_VERSION': '3', 'ROS_DISTRO': 'humble', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'DISPLAY': ':1', 'LANG': 'C.UTF-8', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'PWD': '/workspace/modular_approach/build/modular_perception_pkg', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspace/modular_approach/build/modular_perception_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/modular_approach/install/modular_perception_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1'}, 'shell': False}
+[0.600002] (-) TimerEvent: {}
+[0.700577] (-) TimerEvent: {}
+[0.734217] (modular_perception_pkg) StdoutLine: {'line': b'running develop\n'}
+[0.801078] (-) TimerEvent: {}
+[0.851426] (modular_perception_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[0.851661] (modular_perception_pkg) StdoutLine: {'line': b'writing modular_perception_pkg.egg-info/PKG-INFO\n'}
+[0.851839] (modular_perception_pkg) StdoutLine: {'line': b'writing dependency_links to modular_perception_pkg.egg-info/dependency_links.txt\n'}
+[0.851915] (modular_perception_pkg) StdoutLine: {'line': b'writing entry points to modular_perception_pkg.egg-info/entry_points.txt\n'}
+[0.851988] (modular_perception_pkg) StdoutLine: {'line': b'writing requirements to modular_perception_pkg.egg-info/requires.txt\n'}
+[0.852059] (modular_perception_pkg) StdoutLine: {'line': b'writing top-level names to modular_perception_pkg.egg-info/top_level.txt\n'}
+[0.852943] (modular_perception_pkg) StdoutLine: {'line': b"reading manifest file 'modular_perception_pkg.egg-info/SOURCES.txt'\n"}
+[0.853436] (modular_perception_pkg) StdoutLine: {'line': b"writing manifest file 'modular_perception_pkg.egg-info/SOURCES.txt'\n"}
+[0.854426] (modular_perception_pkg) StdoutLine: {'line': b'running build_ext\n'}
+[0.854515] (modular_perception_pkg) StdoutLine: {'line': b'Creating /workspace/modular_approach/install/modular_perception_pkg/lib/python3.10/site-packages/modular-perception-pkg.egg-link (link to .)\n'}
+[0.855683] (modular_perception_pkg) StdoutLine: {'line': b'Installing cosmos_debug script to /workspace/modular_approach/install/modular_perception_pkg/lib/modular_perception_pkg\n'}
+[0.855839] (modular_perception_pkg) StdoutLine: {'line': b'Installing perception_node script to /workspace/modular_approach/install/modular_perception_pkg/lib/modular_perception_pkg\n'}
+[0.855928] (modular_perception_pkg) StdoutLine: {'line': b'Installing perception_offline script to /workspace/modular_approach/install/modular_perception_pkg/lib/modular_perception_pkg\n'}
+[0.856008] (modular_perception_pkg) StdoutLine: {'line': b'\n'}
+[0.856084] (modular_perception_pkg) StdoutLine: {'line': b'Installed /workspace/modular_approach/build/modular_perception_pkg\n'}
+[0.856157] (modular_perception_pkg) StdoutLine: {'line': b'running symlink_data\n'}
+[0.872959] (modular_perception_pkg) CommandEnded: {'returncode': 0}
+[0.879805] (modular_perception_pkg) JobEnded: {'identifier': 'modular_perception_pkg', 'rc': 0}
+[0.880218] (-) EventReactorShutdown: {}

@@ -1,35 +1,66 @@
 # Perception + Cosmos Reason2 settings
-# cosmos_mode: "debug" uses pre-written fixture | "live" calls vLLM | "ollama" uses local llama3.2
 cosmos_mode: debug
-
-# Fixture file under perception/fixtures/ (used when cosmos_mode: debug)
-# Options: instruction_navigate.json, cosmos_go_straight.json, cosmos_breakdown_subtasks.json
 cosmos_fixture: instruction_navigate.json
-
-# vLLM endpoint (used when cosmos_mode: live)
 vllm_url: http://localhost:8000/v1/chat/completions
 
-# SLAM: stub uses identity pose | orbslam3 needs Python bindings installed
+# Required for Ignition / TurtleBot4 simulation
+use_sim_time: true
+
+# Pose: stub | odom (uses /odom + TF odom->base_link) | orbslam3
+pose_mode: odom
 slam_mode: stub
+odom_topic: /odom
+odom_frame: odom
+base_frame: base_link
+camera_offset:
+  x: 0.1
+  y: 0.0
+  z: 0.3
+heading_offset_deg: 90.0
 orbslam_vocab: Vocabulary/ORBvoc.txt
 orbslam_config: config.yaml
 
-# Default instruction used on first tick (debug) or when no /perception/instruction received
+map_nav:
+  enabled: true
+  frame_height: 480
+  frame_width: 640
+  map_resolution: 5
+  map_size_cm: 2400
+  vision_range: 100
+  hfov: 90.0
+  du_scale: 2
+  camera_height: 0.30
+  num_sem_categories: 16
+  cat_pred_threshold: 5.0
+  exp_pred_threshold: 1.0
+  map_pred_threshold: 1.0
+  frame_id: odom
+  viz_topic: /perception/grid_map/viz
+  obstacle_topic: /perception/grid_map/obstacle
+  explored_topic: /perception/grid_map/explored
+  occupancy_topic: /perception/grid_map/occupancy
+  semantic_map_topic: /perception/grid_map/semantic
+  semantic_labeled_topic: /perception/grid_map/semantic_labeled
+  asm_label_enabled: true
+  asm_label_every_n: 5
+  debug_save_dir: /workspace/modular_approach/grid_map_debug
+
 navigation_instruction: "Go to the red brick after passing the blue brick."
 
-# ZED ROS2 topics
-zed_left_topic: /zed/zed_node/left/image_rect_color
-zed_right_topic: /zed/zed_node/right/image_rect_color
+zed_left_topic: ""
+zed_right_topic: ""
 zed_depth_topic: /zed/zed_node/depth/depth_registered
 instruction_topic: /perception/instruction
 output_topic: /perception/output
 tick_rate_hz: 5.0
 
-# YOLO weights
-yolo_weights: yolo11m.pt
-yolo_seg_weights: yolo11m-seg.pt
+ignition_zed_camera_topic: /zed/image_rect_color
+ignition_zed_depth_topic: /zed/depth_registered
+camera_info_topic: /zed/camera_info
 
-# Camera intrinsics (ZED 2i 1280x720)
+yolo_weights: /workspace/modular_approach/yolo11m.pt
+yolo_seg_weights: /workspace/modular_approach/yolo11m-seg.pt
+
 camera:
   fx: 527.8
   fy: 527.8
@@ -37,3 +68,5 @@ camera:
   cy: 360.0
   width: 1280
   height: 720
+  height_m: 0.30
+  hfov: 90.0

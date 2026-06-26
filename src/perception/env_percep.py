@@ -11,10 +11,13 @@ def init_free_space_model(weights: str = "yolo11m-seg.pt"):
     _seg_model = YOLO(weights)
 
 
+def get_seg_model():
+    return _seg_model
+
+
 def get_free_space(frame):
     global _seg_model
-    if _seg_model is None:
-        init_free_space_model()
+    if _seg_model is None: init_free_space_model()
 
     free_mask = np.zeros((frame.shape[0], frame.shape[1]), dtype=np.uint8)
     results = _seg_model(frame, verbose=False)
