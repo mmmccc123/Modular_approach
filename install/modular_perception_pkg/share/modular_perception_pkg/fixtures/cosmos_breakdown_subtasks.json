@@ -1,0 +1,13 @@
+{
+  "content": "<think>\nBreak navigation into atomic sub-tasks with visible done conditions.\n</think>\n[\"ACTION: go forward | DONE WHEN: blue brick is centered\", \"ACTION: turn left | DONE WHEN: red brick is visible\", \"ACTION: go forward | DONE WHEN: near red brick\", \"ACTION: stop | DONE WHEN: red brick is close\"]",
+  "parsed_instruction": {
+    "action": "navigate",
+    "target": {},
+    "multi_step": [
+      {"action": "go forward", "target": {"done_when": "blue brick is centered"}},
+      {"action": "turn left", "target": {"done_when": "red brick is visible"}},
+      {"action": "go forward", "target": {"done_when": "near red brick"}},
+      {"action": "stop", "target": {"done_when": "red brick is close"}}
+    ]
+  }
+}

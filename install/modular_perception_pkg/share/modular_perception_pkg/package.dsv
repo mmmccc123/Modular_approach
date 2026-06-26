@@ -1,0 +1,9 @@
+source;share/modular_perception_pkg/hook/pythonpath.ps1
+source;share/modular_perception_pkg/hook/pythonpath.dsv
+source;share/modular_perception_pkg/hook/pythonpath.sh
+source;share/modular_perception_pkg/hook/ament_prefix_path.ps1
+source;share/modular_perception_pkg/hook/ament_prefix_path.dsv
+source;share/modular_perception_pkg/hook/ament_prefix_path.sh
+source;../../build/modular_perception_pkg/share/modular_perception_pkg/hook/pythonpath_develop.ps1
+source;../../build/modular_perception_pkg/share/modular_perception_pkg/hook/pythonpath_develop.dsv
+source;../../build/modular_perception_pkg/share/modular_perception_pkg/hook/pythonpath_develop.sh

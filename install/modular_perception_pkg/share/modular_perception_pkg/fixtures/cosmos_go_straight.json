@@ -1,0 +1,17 @@
+{
+  "content": "<think>\nPath ahead is clear. Continue forward toward the blue brick.\n</think>\ngo straight",
+  "tool_calls": [
+    {
+      "id": "call_debug_1",
+      "type": "function",
+      "function": {
+        "name": "move_robot",
+        "arguments": "{\"direction\": \"straight\"}"
+      }
+    }
+  ],
+  "parsed_instruction": {
+    "action": "move_robot",
+    "target": {"direction": "straight"}
+  }
+}

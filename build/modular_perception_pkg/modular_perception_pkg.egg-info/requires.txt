@@ -1,0 +1,5 @@
+setuptools
+pyyaml
+requests
+ultralytics
+numpy

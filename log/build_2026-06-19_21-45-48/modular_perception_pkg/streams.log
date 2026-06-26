@@ -1,0 +1,58 @@
+[1.149s] Invoking command in '/workspace/classic/build/modular_perception_pkg': PYTHONPATH=/workspace/classic/build/modular_perception_pkg/prefix_override:/workspace/classic/install/modular_perception_pkg/lib/python3.10/site-packages: /usr/bin/python3 setup.py develop --editable --build-directory /workspace/classic/build/modular_perception_pkg/build --no-deps install_data
+[1.530s] running develop
+[1.530s] /usr/local/lib/python3.10/dist-packages/setuptools/command/develop.py:41: EasyInstallDeprecationWarning: easy_install command is deprecated.
+[1.530s] !!
+[1.530s] 
+[1.530s]         ********************************************************************************
+[1.531s]         Please avoid running ``setup.py`` and ``easy_install``.
+[1.531s]         Instead, use pypa/build, pypa/installer or other
+[1.531s]         standards-based tools.
+[1.531s] 
+[1.531s]         See https://github.com/pypa/setuptools/issues/917 for details.
+[1.531s]         ********************************************************************************
+[1.531s] 
+[1.531s] !!
+[1.531s]   easy_install.initialize_options(self)
+[1.561s] /usr/local/lib/python3.10/dist-packages/setuptools/_distutils/cmd.py:90: SetuptoolsDeprecationWarning: setup.py install is deprecated.
+[1.561s] !!
+[1.561s] 
+[1.561s]         ********************************************************************************
+[1.561s]         Please avoid running ``setup.py`` directly.
+[1.561s]         Instead, use pypa/build, pypa/installer or other
+[1.561s]         standards-based tools.
+[1.562s] 
+[1.562s]         See https://blog.ganssle.io/articles/2021/10/setup-py-deprecated.html for details.
+[1.562s]         ********************************************************************************
+[1.562s] 
+[1.562s] !!
+[1.562s]   self.initialize_options()
+[1.709s] running egg_info
+[1.724s] creating modular_perception_pkg.egg-info
+[1.724s] writing modular_perception_pkg.egg-info/PKG-INFO
+[1.725s] writing dependency_links to modular_perception_pkg.egg-info/dependency_links.txt
+[1.725s] writing entry points to modular_perception_pkg.egg-info/entry_points.txt
+[1.725s] writing requirements to modular_perception_pkg.egg-info/requires.txt
+[1.726s] writing top-level names to modular_perception_pkg.egg-info/top_level.txt
+[1.726s] writing manifest file 'modular_perception_pkg.egg-info/SOURCES.txt'
+[1.759s] reading manifest file 'modular_perception_pkg.egg-info/SOURCES.txt'
+[1.760s] writing manifest file 'modular_perception_pkg.egg-info/SOURCES.txt'
+[1.833s] running build_ext
+[1.833s] Creating /workspace/classic/install/modular_perception_pkg/lib/python3.10/site-packages/modular-perception-pkg.egg-link (link to .)
+[1.834s] Installing cosmos_debug script to /workspace/classic/install/modular_perception_pkg/lib/modular_perception_pkg
+[1.835s] Installing perception_node script to /workspace/classic/install/modular_perception_pkg/lib/modular_perception_pkg
+[1.835s] Installing perception_offline script to /workspace/classic/install/modular_perception_pkg/lib/modular_perception_pkg
+[1.835s] Installing planning_node script to /workspace/classic/install/modular_perception_pkg/lib/modular_perception_pkg
+[1.835s] 
+[1.836s] Installed /workspace/classic/build/modular_perception_pkg
+[1.836s] running install_data
+[1.836s] creating /workspace/classic/install/modular_perception_pkg/share/ament_index/resource_index/packages
+[1.836s] copying resource/modular_perception_pkg -> /workspace/classic/install/modular_perception_pkg/share/ament_index/resource_index/packages
+[1.837s] copying package.xml -> /workspace/classic/install/modular_perception_pkg/share/modular_perception_pkg
+[1.837s] creating /workspace/classic/install/modular_perception_pkg/share/modular_perception_pkg/config
+[1.837s] copying perception/perception_settings.yaml -> /workspace/classic/install/modular_perception_pkg/share/modular_perception_pkg/config
+[1.837s] copying perception/config.yaml -> /workspace/classic/install/modular_perception_pkg/share/modular_perception_pkg/config
+[1.838s] creating /workspace/classic/install/modular_perception_pkg/share/modular_perception_pkg/fixtures
+[1.838s] copying perception/fixtures/cosmos_go_straight.json -> /workspace/classic/install/modular_perception_pkg/share/modular_perception_pkg/fixtures
+[1.838s] copying perception/fixtures/instruction_navigate.json -> /workspace/classic/install/modular_perception_pkg/share/modular_perception_pkg/fixtures
+[1.838s] copying perception/fixtures/cosmos_breakdown_subtasks.json -> /workspace/classic/install/modular_perception_pkg/share/modular_perception_pkg/fixtures
+[1.910s] Invoked command in '/workspace/classic/build/modular_perception_pkg' returned '0': PYTHONPATH=/workspace/classic/build/modular_perception_pkg/prefix_override:/workspace/classic/install/modular_perception_pkg/lib/python3.10/site-packages: /usr/bin/python3 setup.py develop --editable --build-directory /workspace/classic/build/modular_perception_pkg/build --no-deps install_data

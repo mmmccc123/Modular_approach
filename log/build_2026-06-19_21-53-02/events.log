@@ -1,0 +1,78 @@
+[0.000000] (-) TimerEvent: {}
+[0.000285] (modular_perception_pkg) JobQueued: {'identifier': 'modular_perception_pkg', 'dependencies': OrderedDict()}
+[0.000634] (modular_perception_pkg) JobStarted: {'identifier': 'modular_perception_pkg'}
+[0.099517] (-) TimerEvent: {}
+[0.199892] (-) TimerEvent: {}
+[0.300249] (-) TimerEvent: {}
+[0.400647] (-) TimerEvent: {}
+[0.500984] (-) TimerEvent: {}
+[0.601277] (-) TimerEvent: {}
+[0.701585] (-) TimerEvent: {}
+[0.801900] (-) TimerEvent: {}
+[0.902198] (-) TimerEvent: {}
+[1.002514] (-) TimerEvent: {}
+[1.102844] (-) TimerEvent: {}
+[1.112073] (modular_perception_pkg) Command: {'cmd': ['/usr/bin/python3', 'setup.py', 'develop', '--editable', '--build-directory', '/workspace/classic/build/modular_perception_pkg/build', '--no-deps', 'install_data'], 'cwd': '/workspace/classic/build/modular_perception_pkg', 'env': {'OPENBLAS_CORETYPE': 'ARMV8', 'PYTHONIOENCODING': 'utf-8', 'HOSTNAME': 'tegra-ubuntu', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/usr/local/cuda/compat:/usr/local/cuda/lib64:', 'HOME': '/root', 'OLDPWD': '/workspace/e2e', 'ROS_PYTHON_VERSION': '3', 'ROS_DISTRO': 'humble', '_': '/usr/bin/colcon', 'NVIDIA_DRIVER_CAPABILITIES': 'all', 'PATH': '/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'en_US.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'ROS_ROOT': '/opt/ros/humble', 'DEBIAN_FRONTEND': 'noninteractive', 'SHELL': '/bin/bash', 'PWD': '/workspace/classic/build/modular_perception_pkg', 'CUDA_HOME': '/usr/local/cuda', 'NVIDIA_VISIBLE_DEVICES': 'all', 'COLCON': '1', 'PYTHONPATH': '/workspace/classic/build/modular_perception_pkg/prefix_override:/workspace/classic/install/modular_perception_pkg/lib/python3.10/site-packages:'}, 'shell': False}
+[1.203176] (-) TimerEvent: {}
+[1.303791] (-) TimerEvent: {}
+[1.404706] (-) TimerEvent: {}
+[1.504362] (modular_perception_pkg) StdoutLine: {'line': b'running develop\n'}
+[1.505034] (-) TimerEvent: {}
+[1.505132] (modular_perception_pkg) StderrLine: {'line': b'/usr/local/lib/python3.10/dist-packages/setuptools/command/develop.py:41: EasyInstallDeprecationWarning: easy_install command is deprecated.\n'}
+[1.505485] (modular_perception_pkg) StderrLine: {'line': b'!!\n'}
+[1.505755] (modular_perception_pkg) StderrLine: {'line': b'\n'}
+[1.506003] (modular_perception_pkg) StderrLine: {'line': b'        ********************************************************************************\n'}
+[1.506267] (modular_perception_pkg) StderrLine: {'line': b'        Please avoid running ``setup.py`` and ``easy_install``.\n'}
+[1.506521] (modular_perception_pkg) StderrLine: {'line': b'        Instead, use pypa/build, pypa/installer or other\n'}
+[1.506760] (modular_perception_pkg) StderrLine: {'line': b'        standards-based tools.\n'}
+[1.506987] (modular_perception_pkg) StderrLine: {'line': b'\n'}
+[1.507211] (modular_perception_pkg) StderrLine: {'line': b'        See https://github.com/pypa/setuptools/issues/917 for details.\n'}
+[1.507432] (modular_perception_pkg) StderrLine: {'line': b'        ********************************************************************************\n'}
+[1.507654] (modular_perception_pkg) StderrLine: {'line': b'\n'}
+[1.507874] (modular_perception_pkg) StderrLine: {'line': b'!!\n'}
+[1.508091] (modular_perception_pkg) StderrLine: {'line': b'  easy_install.initialize_options(self)\n'}
+[1.536972] (modular_perception_pkg) StderrLine: {'line': b'/usr/local/lib/python3.10/dist-packages/setuptools/_distutils/cmd.py:90: SetuptoolsDeprecationWarning: setup.py install is deprecated.\n'}
+[1.537492] (modular_perception_pkg) StderrLine: {'line': b'!!\n'}
+[1.537747] (modular_perception_pkg) StderrLine: {'line': b'\n'}
+[1.537979] (modular_perception_pkg) StderrLine: {'line': b'        ********************************************************************************\n'}
+[1.538228] (modular_perception_pkg) StderrLine: {'line': b'        Please avoid running ``setup.py`` directly.\n'}
+[1.538470] (modular_perception_pkg) StderrLine: {'line': b'        Instead, use pypa/build, pypa/installer or other\n'}
+[1.538697] (modular_perception_pkg) StderrLine: {'line': b'        standards-based tools.\n'}
+[1.538987] (modular_perception_pkg) StderrLine: {'line': b'\n'}
+[1.539213] (modular_perception_pkg) StderrLine: {'line': b'        See https://blog.ganssle.io/articles/2021/10/setup-py-deprecated.html for details.\n'}
+[1.539443] (modular_perception_pkg) StderrLine: {'line': b'        ********************************************************************************\n'}
+[1.539665] (modular_perception_pkg) StderrLine: {'line': b'\n'}
+[1.539883] (modular_perception_pkg) StderrLine: {'line': b'!!\n'}
+[1.540102] (modular_perception_pkg) StderrLine: {'line': b'  self.initialize_options()\n'}
+[1.605232] (-) TimerEvent: {}
+[1.689375] (modular_perception_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[1.704751] (modular_perception_pkg) StdoutLine: {'line': b'writing modular_perception_pkg.egg-info/PKG-INFO\n'}
+[1.705535] (-) TimerEvent: {}
+[1.705636] (modular_perception_pkg) StdoutLine: {'line': b'writing dependency_links to modular_perception_pkg.egg-info/dependency_links.txt\n'}
+[1.706235] (modular_perception_pkg) StdoutLine: {'line': b'writing entry points to modular_perception_pkg.egg-info/entry_points.txt\n'}
+[1.706825] (modular_perception_pkg) StdoutLine: {'line': b'writing requirements to modular_perception_pkg.egg-info/requires.txt\n'}
+[1.707082] (modular_perception_pkg) StdoutLine: {'line': b'writing top-level names to modular_perception_pkg.egg-info/top_level.txt\n'}
+[1.739260] (modular_perception_pkg) StdoutLine: {'line': b"reading manifest file 'modular_perception_pkg.egg-info/SOURCES.txt'\n"}
+[1.741672] (modular_perception_pkg) StdoutLine: {'line': b"writing manifest file 'modular_perception_pkg.egg-info/SOURCES.txt'\n"}
+[1.805723] (-) TimerEvent: {}
+[1.813340] (modular_perception_pkg) StdoutLine: {'line': b'running build_ext\n'}
+[1.813821] (modular_perception_pkg) StdoutLine: {'line': b'Creating /workspace/classic/install/modular_perception_pkg/lib/python3.10/site-packages/modular-perception-pkg.egg-link (link to .)\n'}
+[1.815066] (modular_perception_pkg) StdoutLine: {'line': b'Installing cosmos_debug script to /workspace/classic/install/modular_perception_pkg/lib/modular_perception_pkg\n'}
+[1.815848] (modular_perception_pkg) StdoutLine: {'line': b'Installing perception_node script to /workspace/classic/install/modular_perception_pkg/lib/modular_perception_pkg\n'}
+[1.816662] (modular_perception_pkg) StdoutLine: {'line': b'Installing perception_offline script to /workspace/classic/install/modular_perception_pkg/lib/modular_perception_pkg\n'}
+[1.817214] (modular_perception_pkg) StdoutLine: {'line': b'Installing planning_node script to /workspace/classic/install/modular_perception_pkg/lib/modular_perception_pkg\n'}
+[1.817950] (modular_perception_pkg) StdoutLine: {'line': b'\n'}
+[1.818654] (modular_perception_pkg) StdoutLine: {'line': b'Installed /workspace/classic/build/modular_perception_pkg\n'}
+[1.818962] (modular_perception_pkg) StdoutLine: {'line': b'running install_data\n'}
+[1.819222] (modular_perception_pkg) StdoutLine: {'line': b'copying resource/modular_perception_pkg -> /workspace/classic/install/modular_perception_pkg/share/ament_index/resource_index/packages\n'}
+[1.819484] (modular_perception_pkg) StdoutLine: {'line': b'copying package.xml -> /workspace/classic/install/modular_perception_pkg/share/modular_perception_pkg\n'}
+[1.819728] (modular_perception_pkg) StdoutLine: {'line': b'copying perception/perception_settings.yaml -> /workspace/classic/install/modular_perception_pkg/share/modular_perception_pkg/config\n'}
+[1.819975] (modular_perception_pkg) StdoutLine: {'line': b'copying perception/config.yaml -> /workspace/classic/install/modular_perception_pkg/share/modular_perception_pkg/config\n'}
+[1.820212] (modular_perception_pkg) StdoutLine: {'line': b'copying perception/fixtures/cosmos_go_straight.json -> /workspace/classic/install/modular_perception_pkg/share/modular_perception_pkg/fixtures\n'}
+[1.820442] (modular_perception_pkg) StdoutLine: {'line': b'copying perception/fixtures/instruction_navigate.json -> /workspace/classic/install/modular_perception_pkg/share/modular_perception_pkg/fixtures\n'}
+[1.820714] (modular_perception_pkg) StdoutLine: {'line': b'copying perception/fixtures/cosmos_breakdown_subtasks.json -> /workspace/classic/install/modular_perception_pkg/share/modular_perception_pkg/fixtures\n'}
+[1.889008] (modular_perception_pkg) CommandEnded: {'returncode': 0}
+[1.905885] (-) TimerEvent: {}
+[2.006337] (-) TimerEvent: {}
+[2.024018] (modular_perception_pkg) JobEnded: {'identifier': 'modular_perception_pkg', 'rc': 0}
+[2.025235] (-) EventReactorShutdown: {}

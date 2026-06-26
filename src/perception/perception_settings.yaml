@@ -1,0 +1,39 @@
+# Perception + Cosmos Reason2 settings
+# cosmos_mode: "debug" uses pre-written fixture | "live" calls vLLM | "ollama" uses local llama3.2
+cosmos_mode: debug
+
+# Fixture file under perception/fixtures/ (used when cosmos_mode: debug)
+# Options: instruction_navigate.json, cosmos_go_straight.json, cosmos_breakdown_subtasks.json
+cosmos_fixture: instruction_navigate.json
+
+# vLLM endpoint (used when cosmos_mode: live)
+vllm_url: http://localhost:8000/v1/chat/completions
+
+# SLAM: stub uses identity pose | orbslam3 needs Python bindings installed
+slam_mode: stub
+orbslam_vocab: Vocabulary/ORBvoc.txt
+orbslam_config: config.yaml
+
+# Default instruction used on first tick (debug) or when no /perception/instruction received
+navigation_instruction: "Go to the red brick after passing the blue brick."
+
+# ZED ROS2 topics (ZED SDK v4+ uses color/rect/image; legacy image_rect_color may have no publisher)
+zed_left_topic: /zed/zed_node/left/color/rect/image
+zed_right_topic: /zed/zed_node/right/color/rect/image
+zed_depth_topic: /zed/zed_node/depth/depth_registered
+instruction_topic: /perception/instruction
+output_topic: /perception/output
+tick_rate_hz: 5.0
+
+# YOLO weights (resolved relative to modular/classic at runtime)
+yolo_weights: yolo11m.pt
+yolo_seg_weights: yolo11m-seg.pt
+
+# Camera intrinsics (ZED 2i 1280x720)
+camera:
+  fx: 527.8
+  fy: 527.8
+  cx: 637.9
+  cy: 360.0
+  width: 1280
+  height: 720

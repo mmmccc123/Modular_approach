@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: modular_perception_pkg
+Version: 0.0.1
+Summary: Modular perception layer with Cosmos Reason2 debug mode
+Maintainer: minchan
+Maintainer-email: you@example.com
+License: Apache-2.0
+Requires-Dist: setuptools
+Requires-Dist: pyyaml
+Requires-Dist: requests
+Requires-Dist: ultralytics
+Requires-Dist: numpy
+Dynamic: license
+Dynamic: maintainer
+Dynamic: maintainer-email
+Dynamic: requires-dist
+Dynamic: summary
